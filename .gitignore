@@ -1,0 +1,8 @@
+data/
+models/
+*.parquet
+*.pkl
+*.csv
+.venv/
+__pycache__/
+.DS_Store
